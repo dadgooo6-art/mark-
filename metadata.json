@@ -1,0 +1,6 @@
+{
+  "name": "Durrat Al Riyadh Recruitment Portal",
+  "description": "Bilingual hospitality recruitment, document onboarding, and visa administration portal for Durrat Al Riyadh Resort & Spa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
